@@ -1,5 +1,8 @@
 Welcome to the hilg wiki!
 
 ## TODO
-* Sidebar fields?
 * ```libhilg_sdl```?
+* update README
+* testing framework
+* man page?
+* error on missing libraries when ./configure?
