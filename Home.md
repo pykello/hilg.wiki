@@ -5,8 +5,6 @@ Welcome to the hilg wiki!
 * update README
 * testing framework
 * man page?
-* ```sudo yum install autoconf automake libtool```
-* ```sudo yum install SDL2-devel```
 * avoid screen flicker in ncurses:
   * Use ```werase``` instead of ```wclear```.
   * Use multiple ```wnoutrefresh``` and single ```doupdate``` instead of ```wrefresh```.
